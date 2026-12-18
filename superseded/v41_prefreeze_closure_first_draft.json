@@ -1,0 +1,18 @@
+{
+ "g0_passed": true,
+ "g0": {
+  "n_rows": 900,
+  "row_checks": {
+   "rows_unique_and_complete": true,
+   "seeds_exact": true,
+   "cal_and_variant_ok": true
+  },
+  "identity_l0": true,
+  "worker_state_ok": true,
+  "n_mismatches": 0,
+  "mismatches": [],
+  "max_rel_deviation": 0.0
+ },
+ "runtime_s": 722.7,
+ "note": "Closure mode: variant L0 on the v4.0 seeds 250-299 (calibration i + 50), compared with the published v4.0 VELO rows. No variant L1/L2 and no seed 450-649 was run."
+}
