@@ -1,0 +1,86 @@
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+v4.0 module and reference data verified (MD5).
+v4.0b runner verified (MD5); fitterm_v41.py md5 cae2acfccb5cc0aaddc496c5fc1eb588.
+PASS  evaluation seeds 500-599 (100)
+PASS  calibration seeds 600-699 (j = i + 100)
+PASS  closure seeds are the v4.0 seeds 250-299 with calibration i + 50
+PASS  new seeds disjoint from all earlier seeds 50-499 (incl. v4.0c pilot 450-457, 460)
+PASS  variants L0, L1, L2; cap 6.25 mm
+PASS  budgets 0.98/0.97; G0 budgets 0.98/0.97/0.965
+PASS  fixed full-tag threshold 9
+PASS  L0 replica equals the frozen fit term bit for bit (synthetic sample)
+PASS  L0 replica: fit-success flag identical
+PASS  L1 equals the transverse term alone
+PASS  L2 equals L0 wherever the nearest band is within 6.25 mm
+PASS  L2 differs from L0 for some vertices beyond 6.25 mm
+PASS  L2 never exceeds L0 by construction of the cap in expectation (mean)
+PASS  unknown variant rejected
+PASS  install(L1) replaces the function used by fitterm_v33 and run_v33
+PASS  install(L0) restores the frozen function object
+PASS  set_state(L0): VELO geometry, MS term and variant exact
+PASS  set_state(L1): VELO geometry, MS term and variant exact
+PASS  set_state(L2): VELO geometry, MS term and variant exact
+PASS  tampered MS term detected
+PASS  variant bookkeeping mismatch detected
+PASS  restore() returns the reference geometry and L0
+Frozen modules verified (MD5).
+Frozen modules verified (MD5).
+v3.2 modules and reference data verified (MD5).
+v3.3 modules verified (MD5).
+v3.4 module and reference data verified (MD5).
+v3.5 module and reference data verified (MD5).
+v3.6 module and reference data verified (MD5).
+v3.7 module and reference data verified (MD5); reference geometry recorded.
+v4.0 module and reference data verified (MD5).
+v4.0b runner verified (MD5); fitterm_v41.py md5 cae2acfccb5cc0aaddc496c5fc1eb588.
+PASS  spawn worker L0: geometry, MS term, variant
+PASS  spawn worker L1: geometry, MS term, variant
+PASS  spawn worker L2: geometry, MS term, variant
+PASS  G0 passes on an exact copy
+PASS  G0 fails on a 1e-8 change
+PASS  G0 fails when the L0 identity check fails
+PASS  G0 fails on a duplicated row
+PASS  G0 fails on a wrong calibration seed in one row
+PASS  G0 fails on a wrong variant label
+PASS  G0 fails on a changed stage-1 threshold
+PASS  G1 passes on consistent synthetic rows
+PASS  G1 fails when a stage-1 quantity differs between variants
+PASS  G1 fails when t1 differs between variants
+PASS  G1 fails when the L0 identity flag is false
+PASS  G1 fails on a calibration seed outside 600-699
+PASS  G1 fails on a duplicated row
+PASS  G2 passes with no ceiling hits
+PASS  G2 fails at 6/100 (> 5%)
+PASS  G2 passes at 5/100 (= 5%)
+PASS  aggregate runs and reports timing
+PASS  all predictions confirmed on the nominal synthetic aggregate
+PASS  verdict SUPPORTED
+PASS  C1 refuted at R_UL = 1 exactly
+PASS  C2 refuted when the gap is unchanged
+PASS  C2 refuted when the gap is equal in size on the other side (|0.014| vs |0.014|)
+PASS  C2 confirmed just inside
+PASS  C3 boundary just below (0.986 vs 0.9909999999): CONFIRMED
+PASS  C3 boundary exactly at (0.986 vs 0.991): REFUTED
+PASS  C3 boundary just above (0.986 vs 0.9910000001): REFUTED
+PASS  C4 and S5 refuted at rho = 1.01 exactly
+PASS  verdict PARTIAL when C4 refuted only
+PASS  verdict NOT SUPPORTED when C1 and C2 refuted
+PASS  S1 boundary just inside: CONFIRMED
+PASS  S1 boundary at: REFUTED
+PASS  S2 refuted at R_UL(T) = 1.10 exactly
+PASS  S3 refuted at a drop of exactly 0.10
+PASS  S4 refuted at rho_ho(0.98) = 1.005
+PASS  D1 refuted when L2 differs by 0.005 at one x
+PASS  D2 refuted when R_UL - 1 never changes sign
+PASS  D2 refuted when R_UL only touches 1 (0.99 -> 1.00 -> 0.99)
+PASS  D2 confirmed when R_UL is below 1 at one x and above 1 at another
+PASS  NOT EVALUATED when gates fail
+PASS  INDETERMINATE (ceiling) on G2 failure
+
+65 passed, 0 failed
